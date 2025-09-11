@@ -1,12 +1,65 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Maison de la Fortuna</title>
-  </head>
-  <body class="bg-black text-white">
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison de la Fortuna</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Encabezado principal -->
+  <header class="hero">
+    <h1 class="brand">MAISON DE LA FORTUNA</h1>
+    <p class="slogan">Hay dos tipos de hombres: los que llegan y nadie los ve, y los que llegan sin hacer ruido y todos lo notan. La diferencia está en el reloj que llevan en la muñeca.</p>
+    <div class="socials">
+      <a href="https://instagram.com/maisondelafortuna" target="_blank" class="btn-insta">Instagram</a>
+    </div>
+  </header>
+
+  <!-- Secciones -->
+  <main>
+    <section class="section immediate">
+      <h2>Entrega Inmediata</h2>
+      <p>Accede a relojes exclusivos disponibles ahora mismo en Medellín para entrega inmediata.</p>
+      <a href="#" class="btn">Ver más</a>
+    </section>
+
+    <section class="section exclusive">
+      <h2>Encargos Exclusivos</h2>
+      <ol>
+        <li>Indícanos el modelo exacto del reloj que deseas adquirir.</li>
+        <li>Confirmamos disponibilidad y procedes con el pago inicial del 50%.</li>
+        <li>En 10 a 15 días tendrás en tus manos el reloj de tus sueños y cancelas el valor restante.</li>
+      </ol>
+      <a href="#" class="btn">Haz tu encargo</a>
+    </section>
+  </main>
+
+  <!-- Carrusel de marcas -->
+  <section class="brands">
+    <h3>Marcas que manejamos</h3>
+    <div class="carousel">
+      <div class="carousel-track">
+        <img src="images/logos/rolex.png" alt="Rolex">
+        <img src="images/logos/ap.png" alt="Audemars Piguet">
+        <img src="images/logos/patek.png" alt="Patek Philippe">
+        <img src="images/logos/richardmille.png" alt="Richard Mille">
+        <img src="images/logos/cartier.png" alt="Cartier">
+        <img src="images/logos/omega.png" alt="Omega">
+        <img src="images/logos/hublot.png" alt="Hublot">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Maison de la Fortuna. Todos los derechos reservados.</p>
+    <a href="https://instagram.com/maisondelafortuna" target="_blank">Instagram</a>
+  </footer>
+
+  <!-- Botón WhatsApp flotante -->
+  <a href="https://wa.me/573216194633" class="whatsapp-float" target="_blank">WhatsApp</a>
+
+  <script src="js/script.js"></script>
+</body>
 </html>
